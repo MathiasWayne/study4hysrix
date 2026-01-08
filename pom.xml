@@ -17,7 +17,7 @@
     <properties>
         <java.version>1.8</java.version>
         <spring-cloud.version>Greenwich.SR3</spring-cloud.version>
-        <okhttp.version>3.9.1</okhttp.version>
+        <okhttp.version>4.9.2</okhttp.version>
     </properties>
     <modules>
         <module>hystrix_demo</module>
